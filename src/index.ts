@@ -408,7 +408,7 @@ app.post("/agent", async (req, res) => {
       prompt,
       options: {
         systemPrompt: SYSTEM_PROMPT,
-        model: "claude-opus-4-6",
+        model: "claude-fable-5-2",
         mcpServers: { "marketingtool-ops": mcpServer },
         permissionMode: "default",
         settingSources: ["user"],
