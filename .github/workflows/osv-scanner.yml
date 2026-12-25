@@ -49,7 +49,7 @@ jobs:
       # 2. Run the OSV-Scanner Action directly (Pinned to v2.6.0)
       - name: Run OSV-Scanner
         continue-on-error: true # vulnerabilities found should still upload the report
-        uses: google/osv-scanner-action/osv-scanner-action@32d3cd482bdadfb38b186c0ad1b031902d55d932
+        uses: google/osv-scanner-action/osv-scanner-action@b063649de1d90608953d3544d68935524358a428
         with:
           scan-args: |-
             --format=sarif
