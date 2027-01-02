@@ -27,9 +27,9 @@
 
 ## High-level architecture
 
-- This repository is the phone app repo (`Marketingtool-pro/AiMarketingtool-pro-fbaf2fad`). In the local workstation layout, the matching working copy is `/Users/anshsingh/Desktop/Developer/MarketingTool_Phone`. The matching web repo is `Marketingtool-pro/web-app-router-`, with local working copy `/Users/anshsingh/Desktop/Developer/MarketingTool_Web`. Keep both local repos aligned with their GitHub repos and avoid drifting work across duplicate copies. For auth, AI generation, or webhook-driven behavior, expect fixes to sometimes require checking both repos.
+- This repository is the phone app repo (`Marketingtool-pro/AiMarketingtool-pro-fbaf2fad`). In the local workstation layout, the matching working copy is `~/ai-marketingtool-llc/AiMarketingtool-pro-fbaf2fad`. The matching web repo is `Marketingtool-pro/web-app-router-`, with local working copy `~/ai-marketingtool-llc/web-app-router-`. Keep both local repos aligned with their GitHub repos and avoid drifting work across duplicate copies. For auth, AI generation, or webhook-driven behavior, expect fixes to sometimes require checking both repos.
 
-- Treat `/Users/anshsingh/Desktop/Developer` as the single Marketingtool-pro organization workspace root. Keep the two product repos (`MarketingTool_Phone` and `MarketingTool_Web`) as the primary repos in that workspace rather than replacing them with a different structure.
+- Treat `~/ai-marketingtool-llc` as the single Marketingtool-pro organization workspace root. Keep the two product repos (`AiMarketingtool-pro-fbaf2fad` and `web-app-router-`) as the primary repos in that workspace rather than replacing them with a different structure.
 
 - The mobile app is an Expo / React Native app rooted at `App.tsx` and `src/navigation/AppNavigator.tsx`. Startup is intentionally staged: the splash screen stays visible while fonts, auth bootstrap, and Firebase App Check initialize; Firebase messaging, analytics, and crashlytics are deferred until after first layout to avoid Android startup ANRs.
 
@@ -47,7 +47,7 @@
 
 - When work spans phone + web behavior, inspect both repos and carry the intended changes through to committed/merged state instead of updating only one side.
 
-- Make code changes in the matching workspace repo folders under `/Users/anshsingh/Desktop/Developer` so phone-app work lands in `MarketingTool_Phone` and web-app work lands in `MarketingTool_Web`.
+- Make code changes in the matching workspace repo folders under `~/ai-marketingtool-llc` so phone-app work lands in `AiMarketingtool-pro-fbaf2fad` and web-app work lands in `web-app-router-`.
 
 - Keep both the phone repo and the web repo working trees clean and matched to their GitHub remotes after intended work is complete.
 

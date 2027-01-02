@@ -10,7 +10,7 @@ action: warn
 
 Before coding in this workspace:
 - Read security and relevant root `*.md` files first
-- Work in the matching local repo under `/Users/anshsingh/Desktop/Developer`
+- Work in the matching local repo under `~/ai-marketingtool-llc`
 - Do not jump to unrelated folders or skip repo context
 
 Before claiming completion:
