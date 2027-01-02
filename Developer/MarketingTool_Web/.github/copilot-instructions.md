@@ -11,9 +11,9 @@
 
 ## High-level architecture
 
-- This repository is the web app repo (`Marketingtool-pro/web-app-router-`). In the local workstation layout, the matching working copy is `/Users/anshsingh/Desktop/Developer/MarketingTool_Web`. The matching phone repo is `Marketingtool-pro/AiMarketingtool-pro-fbaf2fad`, with local working copy `/Users/anshsingh/Desktop/Developer/MarketingTool_Phone`.
+- This repository is the web app repo (`Marketingtool-pro/web-app-router-`). In the local workstation layout, the matching working copy is `~/ai-marketingtool-llc/web-app-router-`. The matching phone repo is `Marketingtool-pro/AiMarketingtool-pro-fbaf2fad`, with local working copy `~/ai-marketingtool-llc/AiMarketingtool-pro-fbaf2fad`.
 
-- Treat `/Users/anshsingh/Desktop/Developer` as the single Marketingtool-pro organization workspace root. Keep the phone and web repos as the primary repos in that workspace.
+- Treat `~/ai-marketingtool-llc` as the single Marketingtool-pro organization workspace root. Keep the phone and web repos as the primary repos in that workspace.
 
 - The web app uses a Vite-based React stack and has production-sensitive paid UI/dependency packages in `package.json` including MUI Pro packages. Treat package updates as product-impacting changes rather than casual maintenance edits.
 
@@ -21,7 +21,7 @@
 
 ## Key conventions
 
-- Make code changes in the matching workspace repo folders under `/Users/anshsingh/Desktop/Developer` so web-app work lands in `MarketingTool_Web` and phone-app work lands in `MarketingTool_Phone`.
+- Make code changes in the matching workspace repo folders under `~/ai-marketingtool-llc` so web-app work lands in `web-app-router-` and phone-app work lands in `AiMarketingtool-pro-fbaf2fad`.
 
 - Keep both the web repo and the phone repo working trees clean and matched to their GitHub remotes after intended work is complete.
 
